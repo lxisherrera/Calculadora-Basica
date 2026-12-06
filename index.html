@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora básica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Calculadora básica</h1>
+        <p>Realiza tus operaciones matemáticas</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section id="calculator" aria-label="Calculadora">
+
+            <input id="display" placeholder="0" 
+                   aria-label="Pantalla de la calculadora" readonly>
+
+            <div id="keys">
+
+                <button onclick="clearDisplay()" class="clear-btn">AC</button>
+                <button onclick="delLast()" class="operator-btn" aria-label="Borrar último carácter">DEL</button>
+                <button onclick="appendToDisplay('%')" class="operator-btn">%</button>
+                <button onclick="appendToDisplay('/')" class="operator-btn">÷</button>
+
+                <button onclick="appendToDisplay('7')">7</button>
+                <button onclick="appendToDisplay('8')">8</button>
+                <button onclick="appendToDisplay('9')">9</button>
+                <button onclick="appendToDisplay('*')" class="operator-btn">×</button>
+
+                <button onclick="appendToDisplay('4')">4</button>
+                <button onclick="appendToDisplay('5')">5</button>
+                <button onclick="appendToDisplay('6')">6</button>
+                <button onclick="appendToDisplay('-')" class="operator-btn">−</button>
+
+                <button onclick="appendToDisplay('1')">1</button>
+                <button onclick="appendToDisplay('2')">2</button>
+                <button onclick="appendToDisplay('3')">3</button>
+                <button onclick="appendToDisplay('+')" class="operator-btn">+</button>
+
+                <button onclick="appendToDisplay('00')">00</button>
+                <button onclick="appendToDisplay('0')">0</button>
+                <button onclick="appendToDisplay('.')">.</button>
+                <button onclick="calculate()" class="equal-btn">=</button>
+
+            </div>
+
+        </section>
+
+        <section id="historial" aria-labelledby="tituloHistorial">
+
+            <h2 id="tituloHistorial">Historial de operaciones</h2>
+
+            <p class="descripcion">Consulta tus cálculos anteriores.</p>
+
+            <ul id="listaHistorial" aria-live="polite"></ul>
+
+            <button id="limpiarHistorial">Limpiar historial</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Diseño Web II | Actividad 2</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
